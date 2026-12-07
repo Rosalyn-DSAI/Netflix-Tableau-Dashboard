@@ -11,7 +11,7 @@ This project helps answer questions like:
 ---
 
 ## 🔗 Live Dashboard (Tableau Public)
-👉 https://public.tableau.com/app/profile/rosalyn.ezeako/viz/Netflix_17688497456620/Netflix?publish=yes
+👉 https://public.tableau.com/app/profile/rosalyn.ezeako/viz/Netflix_17688497456620/Netflix
 
 ---
 
